@@ -1,6 +1,6 @@
 # Cauldron
 
-Cauldron is Procyonsoft's private, reusable CMS and AI application platform foundation. Websites and applications install Cauldron as a versioned dependency, update it like a conventional CMS, and extend it through supported modules, themes, configuration, and content.
+Cauldron is Procyonsoft's reusable CMS and AI application platform foundation, publicly available for self-hosting. Websites and applications install Cauldron as a versioned dependency, update it like a conventional CMS, and extend it through supported modules, themes, configuration, and content.
 
 Cauldron is not copy-and-modify boilerplate. Django and Astro remain upstream dependencies; their source code is not vendored, forked, or embedded here.
 
@@ -39,3 +39,7 @@ npm run typecheck
 ```
 
 See `docs/architecture.md` and `docs/development.md` for boundaries, commands, and deferred scope.
+
+## License
+
+Cauldron is licensed under the [Elastic License 2.0](LICENSE) (SPDX `Elastic-2.0`). You are free to use, modify, and self-host Cauldron. Offering Cauldron to third parties as a hosted or managed service is prohibited without a commercial license from Procyonsoft.
